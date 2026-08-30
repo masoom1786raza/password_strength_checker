@@ -23,6 +23,7 @@ The Password Strength Checker is a simple Python program that checks whether a p
 
 ## Technologies Used
 
+* Python
 * Strings
 * Conditions
 * Loops
